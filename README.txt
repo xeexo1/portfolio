@@ -15,7 +15,6 @@
 - Google Fonts: https://fonts.google.com/
 - AOS 공식 문서: https://michalsnik.github.io/aos/
 - W3Schools: https://www.w3schools.com/
-- MDN Web Docs: https://developer.mozilla.org/ko/
 
 4. 배포 주소
 - https://xeexo1.github.io/portfolio/
